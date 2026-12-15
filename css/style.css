@@ -18,3 +18,67 @@ body {
     stroke: currentColor;
     stroke-width: 2;
 }
+
+/* Base button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--button-gap);
+
+    min-height: var(--button-height);
+    padding: 0 var(--button-padding-x);
+
+    font-family: var(--font-primary);
+    font-size: var(--button-font-size);
+    font-weight: var(--button-font-weight);
+    line-height: 1;
+
+    border: 1px solid transparent;
+    border-radius: var(--button-radius);
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: var(--button-transition);
+}
+
+/* Primary button */
+
+.btn-primary {
+    background-color: var(--color-aubergine-800);
+    color: var(--color-stone-50);
+    border-color: var(--color-aubergine-800);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-aubergine-700);
+    border-color: var(--color-aubergine-700);
+    color: var(--color-stone-50);
+}
+
+/* Secondary button */
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-aubergine-800);
+    border-color: var(--color-aubergine-800);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-lavender-100);
+    color: var(--color-aubergine-800);
+}
+
+/* Ghost button */
+
+.btn-ghost {
+    background-color: transparent;
+    color: var(--color-aubergine-800);
+    border-color: transparent;
+}
+
+.btn-ghost:hover {
+    color: var(--color-lavender-700);
+}

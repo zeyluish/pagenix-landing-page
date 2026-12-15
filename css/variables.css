@@ -21,4 +21,14 @@
     --color-lavender-300: #B6A9BD; /* Subtle accents and decorative elements */
     --color-lavender-500: #9C88A8; /* Primary accent: icons and graphic elements */
     --color-lavender-700: #80658F; /* Dark accents, links and interactive states */
+
+/* Button tokens: shared size and interaction styles. */
+
+  --button-height: 3rem; /* Minimum button height */
+  --button-padding-x: 1.5rem; /* Horizontal space inside the button */
+  --button-radius: 0.5rem; /* Corner rounding */
+  --button-font-size: 0.875rem; /* Button label size */
+  --button-font-weight: 600; /* Button label thickness */
+  --button-gap: 0.5em; /* Space between button text and icon */
+  --button-transition: 200ms ease; /* Hover transition duration and easing */
 }
