@@ -13,6 +13,8 @@
 body {
   font-family: var(--font-primary);
   font-weight: 400;
+    background-color: var(--color-stone-100);
+    color: var(--color-aubergine-800);
 }
 
 /* Global Lucide Icons Styling */
@@ -148,6 +150,51 @@ body {
 /* =========================
    04. NAVBAR
 ========================= */
+
+.navbar {
+    padding: 1rem 0;
+    background: var(--color-stone-100);
+    color: var(--color-aubergine-800);
+}
+
+.navbar-brand img {
+    display: block;
+    width: 148px;
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar .nav-link {
+    color: var(--color-aubergine-800);
+    font-weight: 600;
+    transition: color var(--button-transition);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+    color: var(--color-lavender-700);
+}
+
+.navbar .navbar-toggler {
+    border-color: var(--color-stone-200);
+}
+
+.navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem var(--color-lavender-300);
+}
+
+.navbar-cta .btn-primary {
+    background-color: var(--color-aubergine-800);
+    color: var(--color-stone-50);
+    border-color: var(--color-aubergine-800);
+}
+
+.navbar-cta .btn-primary:hover,
+.navbar-cta .btn-primary:focus-visible {
+    background-color: var(--color-aubergine-700);
+    color: var(--color-stone-50);
+    border-color: var(--color-aubergine-700);
+}
 
 /* =========================
    05. HERO
