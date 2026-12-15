@@ -819,3 +819,154 @@ body {
         font-size: 0.85rem;
     }
 }
+
+/* =========================
+   07. OFFER BENEFITS
+========================= */
+
+.offer-benefits {
+    padding: clamp(2.5rem, 5vw, 4rem) 0;
+    background-color: var(--color-stone-100);
+}
+
+.offer-benefits-panel {
+    border: 1px solid color-mix(in srgb, var(--color-aubergine-900) 12%, transparent);
+    border-radius: 2rem;
+    background-color: var(--color-aubergine-800);
+    color: var(--color-stone-50);
+    box-shadow: 0 1.5rem 3.5rem color-mix(in srgb, var(--color-aubergine-900) 14%, transparent);
+}
+
+.offer-benefits-intro h2 {
+    max-width: 15ch;
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.offer-benefits-summary {
+    max-width: 34rem;
+    margin: 0;
+    color: var(--color-stone-200);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.offer-benefits-grid {
+    align-items: stretch;
+}
+
+.offer-benefit-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 22rem;
+    padding: 1.5rem;
+    border: 1px solid var(--color-stone-200);
+    border-radius: 1.25rem;
+    background-color: var(--color-stone-50);
+    color: var(--color-aubergine-800);
+    transition: transform var(--card-transition), border-color var(--card-transition),
+        background-color var(--card-transition), box-shadow var(--card-transition);
+}
+
+.offer-benefit-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 2.25rem;
+}
+
+.offer-benefit-number {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--color-aubergine-800);
+    color: var(--color-stone-50);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.offer-benefit-label {
+    color: var(--color-aubergine-500);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.offer-benefit-card h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.offer-benefit-description {
+    margin-bottom: 2rem;
+    color: var(--color-aubergine-500);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.offer-benefit-included {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding: 0.9rem;
+    border: 1px solid var(--color-stone-200);
+    border-radius: 0.85rem;
+    background-color: var(--color-stone-100);
+}
+
+.offer-benefit-dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    flex: 0 0 auto;
+    margin-top: 0.35rem;
+    border-radius: 50%;
+    background-color: var(--color-lavender-500);
+}
+
+.offer-benefit-included-label {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--color-aubergine-500);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.offer-benefit-included p {
+    margin: 0;
+    color: var(--color-aubergine-800);
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+@media (hover: hover) {
+    .offer-benefit-card:hover {
+        transform: translateY(-0.75rem);
+        border-color: var(--color-lavender-300);
+        background-color: var(--color-lavender-100);
+        box-shadow: 0 1rem 2.5rem color-mix(in srgb, var(--color-aubergine-900) 24%, transparent);
+    }
+
+    .offer-benefit-card:hover .offer-benefit-number {
+        background-color: var(--color-lavender-500);
+    }
+
+    .offer-benefit-card:hover .offer-benefit-included {
+        border-color: var(--color-lavender-300);
+        background-color: var(--color-stone-50);
+    }
+}
