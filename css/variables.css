@@ -1,0 +1,22 @@
+:root {
+
+  /* Light palette: backgrounds and surfaces. */
+
+    --color-stone-50: #F4F2ED; /* Cards and light surfaces */
+    --color-stone-100: #EAE8E1; /* Main website background */
+    --color-stone-200: #DAD7CE; /* Borders and separators */
+
+/* Dark palette: text and contrast. */
+
+    --color-aubergine-500: #514956; /* Secondary text and subtle elements */
+    --color-aubergine-700: #342E37; /* Secondary dark cards and sections */
+    --color-aubergine-800: #28232B; /* Primary text, buttons and dark backgrounds */
+    --color-aubergine-900: #1D1920; /* Very dark backgrounds and footer */
+
+/* Accent palette: brand identity and creativity. */
+
+    --color-lavender-100: #F0ECF2; /* Light tinted backgrounds */
+    --color-lavender-300: #B6A9BD; /* Subtle accents and decorative elements */
+    --color-lavender-500: #9C88A8; /* Primary accent: icons and graphic elements */
+    --color-lavender-700: #80658F; /* Dark accents, links and interactive states */
+}
