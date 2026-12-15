@@ -1,5 +1,7 @@
 :root {
 
+  --font-primary: 'Manrope', sans-serif;
+
   /* Light palette: backgrounds and surfaces. */
 
     --color-stone-50: #F4F2ED; /* Cards and light surfaces */
