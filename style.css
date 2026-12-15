@@ -3,3 +3,11 @@
   margin: 0;
   padding: 0;
 }
+
+/* Global Lucide Icons Styling */
+[data-lucide] {
+    width: 24px;
+    height: 24px;
+    stroke: currentColor;
+    stroke-width: 2;
+}
