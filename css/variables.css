@@ -24,11 +24,19 @@
 
 /* Button tokens: shared size and interaction styles. */
 
-  --button-height: 3rem; /* Minimum button height */
-  --button-padding-x: 1.5rem; /* Horizontal space inside the button */
-  --button-radius: 0.5rem; /* Corner rounding */
-  --button-font-size: 0.875rem; /* Button label size */
-  --button-font-weight: 600; /* Button label thickness */
-  --button-gap: 0.5em; /* Space between button text and icon */
-  --button-transition: 200ms ease; /* Hover transition duration and easing */
+    --button-height: 3rem; /* Minimum button height */
+    --button-padding-x: 1.5rem; /* Horizontal space inside the button */
+    --button-radius: 0.5rem; /* Corner rounding */
+    --button-font-size: 0.875rem; /* Button label size */
+    --button-font-weight: 600; /* Button label thickness */
+    --button-gap: 0.5em; /* Space between button text and icon */
+    --button-transition: 200ms ease; /* Hover transition duration and easing */
+
+/* Card tokens: shared spacing, shape, and hover motion. */
+
+    --card-padding: 1.5rem; /* Space inside each card */
+    --card-radius: 1rem; /* Card corner rounding */
+    --card-border-width: 1px; /* Border thickness */
+    --card-transition: 250ms ease; /* Transition duration and easing */
+    --card-hover-translate: -0.25rem; /* Upward movement on hover */
 }
